@@ -1,10 +1,12 @@
-# OMEROAgent
+# OMERO
+
+A Biorouter extension for OMERO.
 
 Retired. This extension no longer calls OMERO and only reports that it is retired. Remove it.
 
 Current version: **0.2.0**
 
-> **Retired.** OMEROAgent was retired on 2026-11-22 and no longer calls any service. Why: OMERO.web logs in with a session and a CSRF token against your own server. This extension sent Basic authentication to a placeholder address, so it never worked, and no OMERO account was available to test a rebuild. Use instead: Browse your images in OMERO.web in the browser, and use the microscopy-image-analysis skill in BAAM to analyse images you export.
+> **Retired.** OMERO was retired on 2026-11-22 and no longer calls any service. Why: OMERO.web logs in with a session and a CSRF token against your own server. This extension sent Basic authentication to a placeholder address, so it never worked, and no OMERO account was available to test a rebuild. Use instead: Browse your images in OMERO.web in the browser, and use the microscopy-image-analysis skill in BAAM to analyse images you export.
 
 This is the final release of a retired Biorouter extension. It replaces every
 earlier tool with one, `omero_status`, which shows the notice above. It holds no
@@ -13,7 +15,7 @@ Biorouter once you no longer need the notice.
 
 ## Tools
 
-- `omero_status`: shows why OMEROAgent was retired and what to use instead. It calls no service.
+- `omero_status`: shows why OMERO was retired and what to use instead. It calls no service.
 
 ## Bundled skills
 
